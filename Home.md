@@ -1,1 +1,5 @@
-Welcome to the eggnog_docs wiki!
+Welcome to the eggNOG database documentation wiki. 
+
+- Methods
+- FAQ
+- [[Description of download files]] 
