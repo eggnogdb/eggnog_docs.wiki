@@ -27,10 +27,10 @@ for line in open('e6.all_raw_trees_and_algs.tsv'):
 
 ```
 
-[e6.dup_profiles.json](http://eggnog6.embl.de/download/eggnog_6.0/e6.dup_profiles.json)                               16-Sep-2022 07:31      1G
-[e6.func_profiles.json](http://eggnog6.embl.de/download/eggnog_6.0/e6.func_profiles.json)                              16-Sep-2022 07:55     17G
-[e6.og2level.tsv](http://eggnog6.embl.de/download/eggnog_6.0/e6.og2level.tsv)                                    16-Sep-2022 16:22    198M
-[e6.og2parents_and_children.new.tsv](http://eggnog6.embl.de/download/eggnog_6.0/e6.og2parents_and_children.new.tsv)                 14-Sep-2022 16:48    375M
-[e6.og2seqs_and_species.tsv](http://eggnog6.embl.de/download/eggnog_6.0/e6.og2seqs_and_species.tsv)                         14-Sep-2022 16:51     10G
-[e6.seq2ogs.tsv](http://eggnog6.embl.de/download/eggnog_6.0/e6.seq2ogs.tsv)                                     14-Sep-2022 16:49      4G
-[e6.taxa_profiles.json](http://eggnog6.embl.de/download/eggnog_6.0/e6.taxa_profiles.json)                              16-Sep-2022 07:34      7G
+### e6.dup_profiles.json (1G)
+### e6.func_profiles.json (17G)
+### e6.og2level.tsv (198M)
+### e6.og2parents_and_children.new.tsv (375M)
+### e6.og2seqs_and_species.tsv (10G)
+### e6.seq2ogs.tsv (4G)
+### e6.taxa_profiles.json (7G)
