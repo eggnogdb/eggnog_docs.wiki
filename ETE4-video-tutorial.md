@@ -19,3 +19,4 @@ https://user-images.githubusercontent.com/10198597/196110379-9ddd146b-3072-44fc-
 * Also in the Control Panel you can activate the layout  “Last common ancestor”, This layout showl the last common ancestor for each internal node on the tree.
 * Sometimes, layout will appears one over the others, to solve that you just need to play with the zoom to display the layouts in the right position
 
+
